@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson Plan Prompt Builder (Free) — ChatGPT &amp; Gemini Prompts for Teachers | TeachWithPrompts</title>
+<meta name="description" content="Free lesson plan prompt generator for teachers. Choose grade, subject, time and format, then copy a detailed prompt into ChatGPT or Gemini to get a complete lesson plan.">
+<link rel="canonical" href="https://linhngooo.github.io/teachwithprompts/tools/lesson-plan-prompt-builder/">
+<meta property="og:title" content="Lesson Plan Prompt Builder (Free) — ChatGPT &amp; Gemini Prompts for Teachers | TeachWithPrompts">
+<meta property="og:description" content="Free lesson plan prompt generator for teachers. Choose grade, subject, time and format, then copy a detailed prompt into ChatGPT or Gemini to get a complete lesson plan.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://linhngooo.github.io/teachwithprompts/tools/lesson-plan-prompt-builder/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍎</text></svg>">
+<link rel="stylesheet" href="../../assets/style.css">
+<!-- ADSENSE: after approval, paste your AdSense <script> tag here (see HUONG-DAN.md) -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Lesson Plan Prompt Builder (Free) \u2014 ChatGPT & Gemini Prompts for Teachers", "description": "Free lesson plan prompt generator for teachers. Choose grade, subject, time and format, then copy a detailed prompt into ChatGPT or Gemini to get a complete lesson plan.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <a class="logo" href="../../">Teach<span>With</span>Prompts</a>
+  <nav class="nav">
+    <a href="../../#tools">Free Tools</a>
+    <a href="../../#guides">Guides</a>
+    <a href="../../about/">About</a>
+  </nav>
+</div></header>
+<main>
+<div class="article" style="max-width:900px">
+  <span class="tag tool">Free tool</span>
+  <h1>Lesson Plan Prompt Builder</h1>
+  <p class="lead">Fill in the boxes, click <strong>Build my prompt</strong>, then paste the result into ChatGPT, Gemini or Claude. A detailed prompt is the difference between a generic lesson and one you can actually teach tomorrow.</p>
+
+  <div class="tool-box">
+    <div class="form-grid">
+      <div><label for="grade">Grade level</label>
+        <select id="grade">
+          <option>Pre-K</option><option>Kindergarten</option><option>1st grade</option><option selected>2nd grade</option>
+          <option>3rd grade</option><option>4th grade</option><option>5th grade</option><option>6th grade</option>
+          <option>7th grade</option><option>8th grade</option><option>9th grade</option><option>10th grade</option>
+          <option>11th grade</option><option>12th grade</option><option>Adult ESL</option>
+        </select></div>
+      <div><label for="subject">Subject</label>
+        <select id="subject">
+          <option>English Language Arts</option><option>ESL / ELD</option><option>Math</option><option>Science</option>
+          <option>Social Studies</option><option>Art</option><option>Music</option><option>Physical Education</option>
+          <option>Computer Science</option><option>World Language</option>
+        </select></div>
+      <div><label for="minutes">Lesson length (minutes)</label>
+        <input id="minutes" type="number" min="10" max="180" value="45"></div>
+      <div><label for="format">Lesson format</label>
+        <select id="format">
+          <option value="gradual">I Do / We Do / You Do</option>
+          <option value="5e">5E (Engage, Explore, Explain, Elaborate, Evaluate)</option>
+          <option value="hunter">Madeline Hunter (8 steps)</option>
+          <option value="stations">Learning stations / centers</option>
+          <option value="simple">Simple: warm-up, main activity, wrap-up</option>
+        </select></div>
+    </div>
+
+    <div style="margin-top:16px"><label for="topic">Topic or skill <span class="hint">(required)</span></label>
+      <input id="topic" placeholder="e.g. Adding two-digit numbers with regrouping"></div>
+    <div style="margin-top:16px"><label for="standard">Standard <span class="hint">(optional, e.g. CCSS.MATH.CONTENT.2.NBT.B.5)</span></label>
+      <input id="standard" placeholder="Paste a standard code or description"></div>
+
+    <div style="margin-top:16px"><label>My students include</label>
+      <div class="checks">
+        <label><input type="checkbox" value="English language learners (beginner–intermediate)" checked> English learners</label>
+        <label><input type="checkbox" value="students with IEPs who need extra scaffolding"> Students with IEPs</label>
+        <label><input type="checkbox" value="advanced students who finish early"> Advanced learners</label>
+        <label><input type="checkbox" value="students who struggle to stay focused"> Attention challenges</label>
+      </div></div>
+
+    <div style="margin-top:16px"><label>Include in the plan</label>
+      <div class="checks" id="includes">
+        <label><input type="checkbox" value="a measurable learning objective written as an 'I can' statement" checked> Objective</label>
+        <label><input type="checkbox" value="a materials list" checked> Materials</label>
+        <label><input type="checkbox" value="key vocabulary with kid-friendly definitions" checked> Vocabulary</label>
+        <label><input type="checkbox" value="minute-by-minute timing for every step" checked> Timing</label>
+        <label><input type="checkbox" value="exact teacher script for the explanation" > Teacher script</label>
+        <label><input type="checkbox" value="differentiation for each student group listed above" checked> Differentiation</label>
+        <label><input type="checkbox" value="a 3-question exit ticket with an answer key" checked> Exit ticket</label>
+        <label><input type="checkbox" value="likely misconceptions and how to address them"> Misconceptions</label>
+        <label><input type="checkbox" value="a short homework or extension task"> Homework</label>
+      </div></div>
+
+    <div style="margin-top:16px"><label for="extra">Anything else? <span class="hint">(optional)</span></label>
+      <textarea id="extra" placeholder="e.g. We have only 10 tablets. No printing. Students love dinosaurs."></textarea></div>
+
+    <div class="actions">
+      <button class="btn" id="build">Build my prompt</button>
+      <button class="btn secondary" id="reset" type="button">Reset</button>
+    </div>
+
+    <div class="output" id="out" hidden>
+      <label for="prompt">Your prompt</label>
+      <textarea id="prompt" readonly></textarea>
+      <div class="actions">
+        <button class="btn" data-copy-target="prompt">Copy prompt</button>
+        <a class="btn secondary" href="https://chatgpt.com/" target="_blank" rel="noopener">Open ChatGPT</a>
+        <a class="btn secondary" href="https://gemini.google.com/" target="_blank" rel="noopener">Open Gemini</a>
+      </div>
+      <p class="hint">Tip: after the AI answers, type “Make it shorter” or “Add a hands-on activity” to tweak it. Always check facts and age-appropriateness before teaching.</p>
+    </div>
+  </div>
+
+  <div class="ad-slot"></div>
+
+  <h2>How to use this tool</h2>
+  <ol>
+    <li><strong>Be specific about the topic.</strong> “Fractions” gives a vague lesson. “Comparing fractions with the same denominator using fraction strips” gives a lesson you can teach.</li>
+    <li><strong>Tell the AI who your students are.</strong> Ticking “English learners” makes the AI add visuals, sentence frames and vocabulary support automatically.</li>
+    <li><strong>Paste the prompt, then keep talking.</strong> The first answer is a draft. Ask follow-up questions like “Turn the exit ticket into a Google Form” or “Write this for a substitute teacher.”</li>
+    <li><strong>Check everything.</strong> AI can invent facts, mis-time activities or pick books that are too hard. You are the teacher; it is the assistant.</li>
+  </ol>
+
+  <h2>Why a structured prompt works better</h2>
+  <p>AI chatbots fill every gap you leave with the most average answer. A prompt that states the grade, time, format and student needs removes those gaps. A one-line prompt like “write a lesson about verbs” usually comes back with no timing and no support for English learners. The same request through this builder asks for minute-by-minute timing, sentence frames for English learners and an exit ticket with an answer key, so those parts are much less likely to be missing.</p>
+  <!-- LINH: thêm 1-2 câu trải nghiệm thật của bạn ở đây (ví dụ: bạn dùng công cụ này soạn bài cho lớp Mochi thế nào) + 1 ảnh chụp màn hình kết quả ChatGPT -->
+
+  <h2>Frequently asked questions</h2>
+  <h3>Is this tool free?</h3>
+  <p>Yes. It runs entirely in your browser. Nothing you type is sent to us or stored.</p>
+  <h3>Which AI should I paste the prompt into?</h3>
+  <p>Any modern chatbot works: ChatGPT, Google Gemini, Claude or Microsoft Copilot. If your district provides an approved AI tool, use that one.</p>
+  <h3>Can I put student names in the prompt?</h3>
+  <p>No. Never paste student names, grades or other personal information into a public AI tool. Describe needs in general terms instead (“three students reading below grade level”).</p>
+
+  <p>Want the full walkthrough? Read <a href="../../blog/chatgpt-lesson-plan-step-by-step/">How to Make a Lesson Plan with ChatGPT, Step by Step</a>.</p>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div>© <span data-year></span> TeachWithPrompts — practical AI help for busy teachers.</div>
+  <div><a href="../../about/">About</a><a href="../../contact/">Contact</a><a href="../../privacy-policy/">Privacy Policy</a><a href="../../terms/">Terms</a></div>
+</div></footer>
+<script src="../../assets/main.js"></script>
+<script src="../../assets/lesson-tool.js"></script>
+</body>
+</html>

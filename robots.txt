@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://linhngooo.github.io/teachwithprompts/sitemap.xml
